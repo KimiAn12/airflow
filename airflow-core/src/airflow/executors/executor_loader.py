@@ -29,6 +29,7 @@ from airflow.executors.executor_constants import (
     CORE_EXECUTOR_NAMES,
     KUBERNETES_EXECUTOR,
     LOCAL_EXECUTOR,
+    THREAD_EXECUTOR,
     ConnectorSource,
 )
 from airflow.executors.executor_utils import ExecutorName
@@ -60,6 +61,7 @@ class ExecutorLoader:
         CELERY_EXECUTOR: "airflow.providers.celery.executors.celery_executor.CeleryExecutor",
         KUBERNETES_EXECUTOR: "airflow.providers.cncf.kubernetes."
         "executors.kubernetes_executor.KubernetesExecutor",
+        THREAD_EXECUTOR: "airflow.executors.thread_executor.ThreadExecutor",
     }
 
     @classmethod
